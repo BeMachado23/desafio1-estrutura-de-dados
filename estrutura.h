@@ -7,7 +7,7 @@ typedef struct estrutura* Estrutura;
 
 Estrutura create(void);
 void destroy(Estrutura* e);
-void inserir(Estrutura e, Requisicao* req)
+void inserir(Estrutura e, Requisicao* req);
 
 Requisicao* remover(Estrutura e);
 
